@@ -1,0 +1,27 @@
+﻿# Byte‑compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Django stuff:
+*.sqlite3
+*.log
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# OS / editor / IDE files
+*.swp
+*.swo
+.DS_Store
+.idea/
+.vscode/
+*.iml

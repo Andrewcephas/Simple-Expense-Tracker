@@ -1,0 +1,30 @@
+<h2>Add Expense</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Category:</label>
+    <select name="category" required>
+        {% for c in categories %}
+        <option value="{{ c.id }}">{{ c.name }}</option>
+        {% endfor %}
+    </select>
+    <br><br>
+
+    <label>Amount:</label>
+    <input type="number" name="amount" step="0.01" required>
+    <br><br>
+
+    <label>Date:</label>
+    <input type="date" name="date" required>
+    <br><br>
+
+    <label>Notes:</label>
+    <textarea name="notes" rows="3"></textarea>
+    <br><br>
+
+    <button type="submit">Save Expense</button>
+</form>
+
+<br>
+<a href="/">Back to Dashboard</a>
